@@ -1,0 +1,21 @@
+GDAL dependency for orthomosaic in geotiff format:
+```
+sudo apt-get update
+sudo apt-get install libgdal-dev
+```
+
+
+e.g. for Ubuntu 14.04, ROS indigo
+```
+mkdir -p ~/catkin_ws_aerial_mapper/src
+cd catkin_ws_aerial_mapper
+catkin init
+catkin config --merge-devel # Necessary for catkin_tools >= 0.4.
+catkin config --extend /opt/ros/indigo
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
+cd src
+wstool init
+git clone git@github.com:ethz-asl/aerial_mapper.git
+wstool merge aerial_mapper/install/dependencies.rosinstall
+wstool update -j8
+```
