@@ -1,0 +1,1 @@
+Contributions in form of pull requests are greatly appreciated. Please try to stick to the [Google Style Guide](http://google.github.io/styleguide/cppguide.html).
