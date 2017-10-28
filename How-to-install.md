@@ -19,3 +19,7 @@ git clone git@github.com:ethz-asl/aerial_mapper.git
 wstool merge aerial_mapper/install/dependencies.rosinstall
 wstool update -j8
 ```
+Then to compile:
+```
+catkin build aerial_mapper
+```
