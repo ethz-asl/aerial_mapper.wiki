@@ -3,7 +3,12 @@ GDAL dependency for orthomosaic in geotiff format:
 sudo apt-get update
 sudo apt-get install libgdal-dev
 ```
-
+Curl dependency for Google Maps Api (used for visualization):
+```
+sudo apt-get update
+sudo apt-get install libcurlpp-dev
+sudo apt-get install libcurl4-openssl-dev
+```
 
 e.g. for Ubuntu 14.04, ROS indigo
 ```
