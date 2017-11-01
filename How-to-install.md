@@ -1,4 +1,4 @@
-GDAL dependency for orthomosaic in geotiff format:
+GDAL dependency (used to export orthomosaic as geotiff format):
 ```
 sudo apt-get update
 sudo apt-get install libgdal-dev
