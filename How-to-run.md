@@ -1,6 +1,6 @@
 You can find demo launch files under 
 ```
-cd aerial_mapper_demos/scripts/
+cd aerial_mapper_demos/launch/
 ```
 
 To launch the node, type e.g.:
