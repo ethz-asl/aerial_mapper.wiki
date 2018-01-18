@@ -1,3 +1,28 @@
+Description for Ubuntu 14.04 and ROS indigo. Analog for ROS jade, kinetic, and higher Ubuntu versions.
+
+# Install required system packages
+```
+sudo add-apt-repository "deb http://packages.ros.org/ros/ubuntu trusty main"
+wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+sudo apt-get update
+
+sudo apt-get install ros-indigo-desktop-full doxygen python-setuptools git g++ cppcheck \
+python-git python-wstool python-catkin-tools
+
+# Optional, possibly helpful packages
+sudo apt-get install nautilus-open-terminal synaptic vim 
+```
+### Update ROS environment
+```
+sudo rosdep init
+rosdep update
+echo ". /opt/ros/indigo/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+***
+
+# Install aerial_mapper
 GDAL dependency (used to export orthomosaic as geotiff format):
 ```
 sudo apt-get update
