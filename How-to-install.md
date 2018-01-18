@@ -41,7 +41,7 @@ mkdir -p ~/catkin_ws_aerial_mapper/src
 cd catkin_ws_aerial_mapper
 catkin init
 catkin config --merge-devel # Necessary for catkin_tools >= 0.4.
-catkin config --extend /opt/ros/indigo
+catkin config --extend /opt/ros/indigo # Replace indigo by your ROS version
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
 cd src
 wstool init
