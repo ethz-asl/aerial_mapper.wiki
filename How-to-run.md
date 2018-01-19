@@ -5,7 +5,7 @@ cd aerial_mapper_demos/launch/
 
 To launch the node, type e.g.:
 ```
-roslaunch 0-synthetic-cadastre-dsm.launch
+roslaunch aerial_mapper_demos 0-synthetic-cadastre-dense-pcl.launch
 ```
 ### Datasets
 #### (Semi-)Synthetic Dataset "Cadastre"
