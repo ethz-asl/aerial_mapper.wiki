@@ -47,6 +47,7 @@ cd src
 wstool init
 git clone git@github.com:ethz-asl/aerial_mapper.git
 wstool merge aerial_mapper/install/dependencies.rosinstall
+sed -i 's/WITH_QT=OFF/WITH_QT=ON/g' opencv3_catkin/CMakeLists.txt
 wstool update -j8
 ```
 Then to compile:
