@@ -9,8 +9,11 @@ sudo apt-get update
 sudo apt-get install ros-indigo-desktop-full doxygen python-setuptools git g++ cppcheck \
 python-git python-wstool python-catkin-tools
 
+# Repo dependencies
+sudo apt install autotools-dev doxygen dh-autoreconf git liblapack-dev libblas-dev libgtest-dev --yes
+
 # Optional, possibly helpful packages
-sudo apt-get install nautilus-open-terminal synaptic vim 
+sudo apt-get install nautilus-open-terminal synaptic vim ccache
 ```
 ### Update ROS environment
 ```
