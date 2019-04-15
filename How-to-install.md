@@ -62,7 +62,7 @@ wstool init
 git clone git@github.com:ethz-asl/aerial_mapper.git 
 # alternatively: git clone https://github.com/ethz-asl/aerial_mapper.git
 
-wstool merge aerial_mapper/install/dependencies.rosinstall
+wstool merge aerial_mapper/install/dependencies_ssh.rosinstall
 wstool update -j8
 sed -i 's/WITH_QT=OFF/WITH_QT=ON/g' opencv3_catkin/CMakeLists.txt # only necessary with Ubuntu 14.04
 ```
